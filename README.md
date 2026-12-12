@@ -4,10 +4,10 @@ This repository contains a simple personal portfolio website that showcases proj
 
 ## Demo 
 live demo will shown by this link
-https://arunteja-portfolios.netlify.app/
+https://arunteja-portfolio.netlify.app/
 
 
-https://arunteja-portfolios.netlify.app/
+https://arunteja-portfolio.netlify.app/
 
 ## About
 
