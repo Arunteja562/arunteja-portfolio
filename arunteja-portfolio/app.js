@@ -487,182 +487,12 @@ function initScrollEffects() {
         }
     }, 10));
 }
-
-// Resume Download Function
-function downloadResume() {
-    // Create comprehensive resume content
-    const resumeContent = `
-VASAM ARUNTEJA
-Portfolio: https://vasam-arunteja-portfolio.com
-Email: vasamaruntej143@gmail.com
-Phone: +91 9154922849
-LinkedIn: www.linkedin.com/in/vasam-arunteja2002-00ab11256
-GitHub: Arunteja562
-Location: Warangal/Hanumakonda, Telangana
-
-===============================================
-PROFESSIONAL SUMMARY
-===============================================
-
-Currently pursuing Master's in Computer Applications at Aurora University. Passionate about transforming ideas into impactful digital solutions through programming and creative design. Strong foundation in Python, web development, and graphic design with hands-on experience from internships and academic projects.
-
-===============================================
-EDUCATION
-===============================================
-
-🎓 Master of Computer Applications (MCA)
-   Aurora Deemed to be University
-   Expected: 2025 | Status: Pursuing
-
-🎓 Bachelor of Commerce (B.Com)
-   Bhadruka Commerce Degree College, Hanumakonda
-   Completed: 2023
-
-🎓 Intermediate (M.P.C)
-   Prathibha Junior College, Hanamkonda
-   Completed: 2020
-
-🎓 SSC
-   Ravi Chandra Concept School, Warangal
-   Completed: 2018
-
-===============================================
-TECHNICAL SKILLS
-===============================================
-
-Programming Languages:
-• C++ (85% Proficiency)
-• Python (90% Proficiency) 
-• JavaScript (80% Proficiency)
-
-Frontend Development:
-• HTML5 & CSS3 (95% Proficiency)
-• React.js (75% Proficiency)
-• Bootstrap & Tailwind CSS (85% Proficiency)
-• Responsive Design
-
-Backend Development:
-• Node.js & Express.js (70% Proficiency)
-• Python (90% Proficiency)
-
-Databases:
-• SQL Server (80% Proficiency)
-• MongoDB (75% Proficiency)
-
-Tools & Technologies:
-• Git & GitHub (85% Proficiency)
-• VS Code, Jupyter, Arduino IDE
-• REST API Development (80% Proficiency)
-• Postman for API Testing
-
-Design & Others:
-• Graphic Design (75% Proficiency)
-• CRUD Operations
-• Problem-Solving & Algorithm Design
-
-===============================================
-FEATURED PROJECTS
-===============================================
-
-🩸 Blood Donation Bank Management System
-   Technologies: Visual Studio, SQL Server, Full Stack Development
-   • Built comprehensive donor registration system
-   • Implemented blood stock management with search functionality
-   • Developed user-friendly interface for efficient operations
-   
-🔧 IoT MQ2 Gas Detector
-   Technologies: Arduino IDE, IoT, MQ2 Sensor, Hardware Programming
-   • Developed real-time gas leakage detection system
-   • Implemented buzzer alert mechanism for safety
-   • Created monitoring dashboard for continuous surveillance
-   
-👶 Kindergarten Website
-   Technologies: HTML5, CSS3, JavaScript, Responsive Design
-   • Designed engaging website for preschool
-   • Created interactive elements and mobile-first approach
-   • Implemented responsive design for all devices
-   
-🎓 College Placement Management System
-   Technologies: Frontend Frameworks, Backend, Database, Full Stack
-   • Built comprehensive placement portal for colleges
-   • Developed student profile management system
-   • Implemented company registration and interview scheduling
-
-===============================================
-PROFESSIONAL EXPERIENCE
-===============================================
-
-🏢 Intern - MVG Innovation & Learning
-
-Python Development:
-• Developed small-scale Bio-Medical projects using Jupyter and Spyder
-• Implemented data analysis and visualization solutions
-• Created Python scripts for medical data processing
-
-Graphic Design:
-• Designed professional posters, brochures, and marketing materials
-• Created video content and handled various editing tasks
-• Developed visual identity for company communications
-
-===============================================
-CERTIFICATIONS & ACHIEVEMENTS
-===============================================
-
-🏆 Dynamic Public Speaking - Coursera
-   Certified in professional communication and presentation skills
-
-🥇 Web Development Hackathon Winner
-   CognoRise InfoTech - September Edition
-   Recognized for innovative web development solution
-
-🎯 ICCII 25 Conference Participant
-   International Conference on Computational Intelligence and Industry 5.0
-   Velammal Institute of Technology, Chennai (March 21-22, 2025)
-
-===============================================
-KEY STRENGTHS
-===============================================
-
-✅ Excellent organizational and planning capabilities
-✅ Self-motivated and disciplined approach to work
-✅ Strong dedication to achieving set goals
-✅ Time punctuality and professional discipline
-✅ Fast learner with collaborative team spirit
-✅ Problem-solving mindset with creative thinking
-
-===============================================
-LANGUAGES
-===============================================
-
-• English - Professional Working Proficiency
-• Telugu - Native Speaker
-• Hindi - Conversational
-
-===============================================
-INTERESTS & HOBBIES
-===============================================
-
-• Full Stack Web Development
-• IoT and Hardware Programming
-• Graphic Design and Digital Art
-• Technology Innovation
-• Bio-Medical Applications
-• Open Source Contributions
-
-===============================================
-
-Thank you for considering my application. I am excited about the opportunity to contribute to innovative projects and grow within the technology industry.
-
-Best regards,
-Vasam Arunteja
-    `.trim();
-
     // Create and download the file
-    const blob = new Blob([resumeContent], { type: 'text/plain;charset=utf-8' });
+    const blob = new Blob([resumeContent], { type: 'application/pdf' });
     const url = window.URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'Vasam_Arunteja_Resume.txt';
+    a.download = 'Vasam_Arunteja_Resume.pdf';
     a.style.display = 'none';
     document.body.appendChild(a);
     a.click();
@@ -679,7 +509,6 @@ Vasam Arunteja
             downloadBtn.style.transform = '';
         }, 150);
     }
-}
 
 // Utility Functions
 function debounce(func, wait) {
